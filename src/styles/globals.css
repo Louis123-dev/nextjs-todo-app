@@ -40,3 +40,22 @@ a {
     color-scheme: dark;
   }
 }
+
+/* 1. Ensure the root elements take full height */
+html,
+body,
+/* Next.js renders the entire app inside an element with ID __next */
+#__next {
+  height: 100%; /* Must be 100% to inherit height from <html>/<body> */
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Define the centering container */
+.center-container {
+  display: flex;
+  justify-content: center; /* Centers content horizontally */
+  align-items: center;    /* Centers content vertically */
+  min-height: 100vh;      /* Ensures the container uses the full viewport height */
+  padding: 20px;          /* Adds padding to prevent content from touching the screen edges */
+}
